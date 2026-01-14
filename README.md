@@ -1,2 +1,0 @@
-# myWH
-appid
